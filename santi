@@ -1,0 +1,15 @@
+# Inicializar git en tu carpeta
+git init
+
+# Conectar tu repo local con el de GitHub
+git remote add origin https://github.com/sborassi/amigo-secreto.git
+
+# Agregar todos los archivos
+git add .
+
+# Guardar el primer commit
+git commit -m "Versión inicial del proyecto Amigo Secreto"
+
+# Subirlo a GitHub
+git branch -M main
+git push -u origin main
